@@ -1,4 +1,4 @@
-# FlatKit
+# FlatUI
 
 A flat design system for SwiftUI apps (iPhone, iPad, Mac) and for Rust desktop apps built on GPUI. It ships design tokens and a borderless alert. Sizes follow Apple's Human Interface Guidelines (HIG).
 
@@ -27,11 +27,11 @@ The number in a spacing name is a multiple of 4: `x4` is 16. In Swift, `TouchTar
 Requires iOS 17 or macOS 14.
 
 ```swift
-.package(url: "https://github.com/mantrandev/flatkit", branch: "main")
+.package(url: "https://github.com/mantrandev/flat-ui", branch: "main")
 ```
 
 ```swift
-import FlatKit
+import FlatUI
 import SwiftUI
 
 struct FilterScreen: View {
@@ -80,17 +80,17 @@ Image(systemName: "xmark")
 The crate lives in `rust/`. The alert targets [gpui-kit](https://github.com/longbridge/gpui-kit) 0.12.
 
 ```toml
-flatkit = { git = "https://github.com/mantrandev/flatkit" }
+flat-ui = { git = "https://github.com/mantrandev/flat-ui" }
 ```
 
 For the tokens alone, without GPUI:
 
 ```toml
-flatkit = { git = "https://github.com/mantrandev/flatkit", default-features = false }
+flat-ui = { git = "https://github.com/mantrandev/flat-ui", default-features = false }
 ```
 
 ```rust
-use flatkit::alert::{ActionRole, FlatPalette, flat_alert, flat_button};
+use flat_ui::alert::{ActionRole, FlatPalette, flat_alert, flat_button};
 
 let palette = FlatPalette::dark();
 let cancel = flat_button(&palette, "cancel", "Cancel", ActionRole::Cancel)

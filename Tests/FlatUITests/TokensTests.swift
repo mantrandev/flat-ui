@@ -1,5 +1,5 @@
 import XCTest
-@testable import FlatKit
+@testable import FlatUI
 
 final class TokensTests: XCTestCase {
     func testSpacingScale() {

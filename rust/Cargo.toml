@@ -1,10 +1,10 @@
 [package]
-name = "flatkit"
+name = "flat-ui"
 version = "0.1.0"
 edition = "2024"
 description = "Flat design system for desktop apps: spacing, radius and hit-region tokens, plus a borderless alert for GPUI."
 license = "MIT"
-repository = "https://github.com/mantrandev/flatkit"
+repository = "https://github.com/mantrandev/flat-ui"
 keywords = ["design-system", "gpui", "ui", "tokens"]
 categories = ["gui"]
 

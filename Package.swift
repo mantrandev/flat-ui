@@ -2,13 +2,13 @@
 import PackageDescription
 
 let package = Package(
-    name: "FlatKit",
+    name: "FlatUI",
     platforms: [.iOS(.v17), .macOS(.v14)],
     products: [
-        .library(name: "FlatKit", targets: ["FlatKit"])
+        .library(name: "FlatUI", targets: ["FlatUI"])
     ],
     targets: [
-        .target(name: "FlatKit"),
-        .testTarget(name: "FlatKitTests", dependencies: ["FlatKit"])
+        .target(name: "FlatUI"),
+        .testTarget(name: "FlatUITests", dependencies: ["FlatUI"])
     ]
 )
